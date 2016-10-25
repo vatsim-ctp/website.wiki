@@ -1,7 +1,7 @@
-# Getting Started
+## Getting Started
 
-# User Documentation
+## User Documentation
 
-# Admin Documentation
+## Admin Documentation
 
-# API Documentation
+## API Documentation
