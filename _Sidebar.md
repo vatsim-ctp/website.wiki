@@ -1,3 +1,3 @@
 # Home
-# <installation>
+# Installation
 # Setup
