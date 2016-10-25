@@ -1,3 +1,7 @@
-# Home
-# Installation
-# Setup
+# Getting Started
+
+# User Documentation
+
+# Admin Documentation
+
+# API Documentation
