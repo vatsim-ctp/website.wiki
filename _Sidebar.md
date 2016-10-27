@@ -8,6 +8,8 @@
 
 ## API Documentation
 
+[[Authentication|api_authentication]]
+
 [[GET /status|api_get_status]]
 
 [[GET /flights/list|api_get_flights_list]]
