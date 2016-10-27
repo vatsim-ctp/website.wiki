@@ -7,3 +7,5 @@
 ## Admin Documentation
 
 ## API Documentation
+
+[[GET /status|api_get_status]]
