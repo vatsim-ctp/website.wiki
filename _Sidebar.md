@@ -6,6 +6,20 @@
 
 ## Admin Documentation
 
+[[Dashboard|Admin-Dashboard]]
+
+[[Airports|Admin-Airports]]
+
+[[Flights|Admin-Flights]]
+
+[[Bookings|Admin-Bookings]]
+
+[[Routes|Admin-Routes]]
+
+[[Users|Admin-Users]]
+
+[[Settings|Admin-Settings]]
+
 ## API Documentation
 
 [[Authentication|api_authentication]]
