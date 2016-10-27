@@ -58,9 +58,9 @@
 
 [[Meeting #1 Agenda (Planning)|Meeting-1-Agenda]]
 
-[[Meeting #2 Agenda (Post-Application)|Meeting-2-Agenda]]
+[[Meeting #2 Agenda (Applications)|Meeting-2-Agenda]]
 
-[[Meeting #3 Agenda (Post-Voting)|Meeting-3-agenda]]
+[[Meeting #3 Agenda (Vote Results)|Meeting-3-agenda]]
 
 [[Meeting #4 Agenda (Intro)|Meeting-4-agenda]]
 
