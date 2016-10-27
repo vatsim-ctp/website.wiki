@@ -1,6 +1,6 @@
 ## Getting Started
 
-[[Setup|internal-ref]]
+[[Setup|setup]]
 
 ## User Documentation
 
