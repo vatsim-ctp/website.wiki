@@ -26,14 +26,22 @@
 
 [[GET /status|API:-GET--status]]
 
-[[GET /flights/list|api_get_flights_list]]
+[[GET /flight|api_get_flights_list]]
 
-[[GET /flights/available|api_get_flights_available]]
+[[GET /flight/:id|api_get_flight_by_id]]
 
-[[GET /bookings/list|api_get_bookings_list]]
+[[GET /flight/available|api_get_flights_available]]
 
-[[GET /bookings/callsign/:callsign|api_get_bookings_by_callsign]]
+[[GET /booking|api_get_booking_list]]
 
-[[GET /bookings/aircraft/:aircraft|api_get_bookings_by_callsign]]
+[[GET /booking/:id|api_get_booking_by_id]]
 
-[[GET /bookings/streams|api_get_bookings_streams]]
+[[GET /booking/callsign/:callsign|api_get_bookings_by_callsign]]
+
+[[GET /booking/aircraft/:aircraft|api_get_bookings_by_callsign]]
+
+[[GET /booking/streams|api_get_bookings_streams]]
+
+[[GET /airport|api_get_airport_list]]
+
+[[GET /airport/:icao|api_get_airport]]
