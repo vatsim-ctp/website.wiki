@@ -7,7 +7,7 @@
 3. Follow all instructions in the README file.
 4. All done!
 
-### Website setup
+### Creating an admin account
 In order you setup the website for use, you'll need to ensure that a single user is entered into the system.  There are three ways you can do this.
 
 #### Method 1
@@ -34,3 +34,16 @@ $account->admin = 1;
 $account->save()
 ```
 * Visit `http://www.yourwebsite.com/admin` to complete the setup.
+
+### Website setup
+
+Once you visit `http://www.yourwebsite.com/admin` you will be forced to complete the settings for the website.  There are very few that are mandatory, but they are clearly marked:
+* Code (i.e. WB17)
+* Name (i.e. Cross The Pond Westbound 2017)
+* Direction (i.e. westbound)
+* Date (i.e. 2017-04-10)
+* Start (i.e. 10:00:00)
+* Finish (i.e. 18:00:00
+* Authorisation Code
+ * This will be required whenever destructive actions are performed.  Do not lose, or forget it, as you will not be able to run important flight management scripts without it!
+All settings can be edited at a future point.
