@@ -20,4 +20,4 @@
 
 [[GET /bookings/aircraft/:aircraft|api_get_bookings_by_callsign]]
 
-[[GET /bookings|api_get_bookings]]
+[[GET /bookings/streams|api_get_bookings_streams]]
