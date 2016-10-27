@@ -4,6 +4,14 @@
 
 ## User Documentation
 
+[[Voting|User-Voting]]
+
+[[Flights|User-Flights]]
+
+[[Bookings|User-Bookings]]
+
+[[Account|User-Account]]
+
 ## Admin Documentation
 
 [[Dashboard|Admin-Dashboard]]
